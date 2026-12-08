@@ -14,7 +14,7 @@ I work on data analysis, programming, and research projects, and create digital 
 
 **[Canadian Electricity Forecasting](https://github.com/jaswitze-tech/canadian-electricity-forecasting)** — A seasonal baseline, linear regression and random forest compared using rolling time-based evaluation. Includes province-level MAE/RMSE, validation-only model selection, failure analysis and a Jupyter notebook.
 
-**Forecasting project stack:** pandas · NumPy · scikit-learn · Matplotlib · Jupyter · GitHub Actions. Built with AI assistance; these are tools used in the project, not a claim of independent mastery.
+**Forecasting project stack:** pandas · NumPy · scikit-learn · Matplotlib · Jupyter · GitHub Actions.
 
 ## Selected academic projects
 
