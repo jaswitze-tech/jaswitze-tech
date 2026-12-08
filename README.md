@@ -22,10 +22,18 @@ I work on data analysis, programming, and research projects, and create digital 
 
 **Academic source code, solutions, detailed reports and assignment materials are kept private.** The summaries above describe their scope without publishing solutions. The electricity project is an independent public portfolio project, developed with AI assistance.
 
-## Beyond the projects
+## Research and community
 
-- Research experience in the University of Alberta's GRAIL Lab.
-- Cybersecurity event coordination through WiCyS and computing-community leadership through Ada's Team.
-- Digital content creation, on-camera interviews, and student recruitment.
+**GRAIL Lab · Research Assistant**  
+Worked on a Unity 2D platformer research project using A* pathfinding and an HTML interface to support automated level testing. Communicated the project and technical ideas to audiences with different backgrounds.
+
+**Women in Cybersecurity · VP Events**  
+Helped organize Patch Tuesday sessions, a cross-chapter CTF, an AWS Security Jam and a cyber range with community partners. My involvement focused on event preparation and coordination rather than solving the security challenges.
+
+**Ada's Team · VP Campus Outreach**  
+Lead organizer for a mixer bringing together computing science, mathematics, statistics and engineering clubs; coordinating Ada Hacks.
+
+**UAlberta · Digital content and recruitment**  
+Create student-facing videos and on-camera interviews for university channels, and answer prospective students' questions through tours and recruitment events.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/jasmine-switzer/)
